@@ -1,122 +1,695 @@
-<section class="hero" id="inicio">
+<!DOCTYPE html>
+<html lang="pt-BR">
 
-    <!-- LADO ESQUERDO -->
-    <div class="hero-left">
+<head>
+    <meta charset="UTF-8">
 
-        <p class="eyebrow">
-            ✦ MARIJU • MANOEL RIBAS
-        </p>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <h1>
-            Seu estilo.
-            <br>
-            <em>Seu momento.</em>
-            <br>
-            Seu lugar.
-        </h1>
+    <title>Mariju | Manoel Ribas</title>
 
-        <p class="hero-text">
-            Acessórios, cosméticos, esmalteria,
-            decoração e presentes escolhidos
-            para deixar seus momentos ainda mais especiais.
-        </p>
+    <meta
+        name="description"
+        content="Mariju Manoel Ribas - acessórios, cosméticos, esmalteria, decoração e presentes."
+    >
 
-        <div class="buttons">
+    <link rel="stylesheet" href="style.css">
 
-            <a href="#categorias" class="button pink">
-                Conheça a Mariju
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <!-- =========================
+         MENU
+    ========================== -->
+
+    <header class="menu">
+
+        <a href="#inicio" class="logo">
+            mariju<span>.</span>
+        </a>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#categorias">Categorias</a>
+            <a href="#galeria">Fotos</a>
+            <a href="#localizacao">Localização</a>
+        </nav>
+
+        <a href="#catalogo" class="menu-button">
+            Catálogo
+        </a>
+
+    </header>
+
+
+    <!-- =========================
+         INÍCIO
+    ========================== -->
+
+    <main>
+
+        <section id="inicio" class="hero">
+
+            <div class="hero-decoration decoration-1">
+                ✦
+            </div>
+
+            <div class="hero-decoration decoration-2">
+                ♡
+            </div>
+
+            <div class="hero-decoration decoration-3">
+                ✿
+            </div>
+
+
+            <!-- TEXTO -->
+
+            <div class="hero-content">
+
+                <div class="tag">
+                    ✦ MARIJU • MANOEL RIBAS
+                </div>
+
+                <h1>
+                    Um mundo
+                    <br>
+
+                    <span>cor-de-rosa</span>
+
+                    <br>
+
+                    para você.
+                </h1>
+
+                <p>
+                    Acessórios, cosméticos, esmalteria,
+                    decoração e presentes para deixar
+                    cada momento ainda mais especial.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="#categorias"
+                        class="main-button"
+                    >
+                        Conheça a Mariju
+                    </a>
+
+                    <a
+                        href="#localizacao"
+                        class="location-link"
+                    >
+                        📍 Onde estamos
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CATÁLOGO -->
+
+            <div class="catalogo" id="catalogo">
+
+                <div class="catalogo-header">
+
+                    <div class="catalogo-icon">
+                        ♡
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            MARIJU
+                        </strong>
+
+                        <small>
+                            CATÁLOGO
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <h2>
+                    Conheça nossas
+                    <em>novidades.</em>
+                </h2>
+
+
+                <p class="catalogo-description">
+                    Quer conhecer nossos produtos?
+                    Informe seu nome e WhatsApp
+                    para acessar nosso catálogo.
+                </p>
+
+
+                <form id="catalogoForm">
+
+                    <label for="nome">
+
+                        Seu nome
+
+                        <input
+                            type="text"
+                            id="nome"
+                            placeholder="Digite seu nome"
+                            autocomplete="name"
+                            required
+                        >
+
+                    </label>
+
+
+                    <label for="telefone">
+
+                        Seu WhatsApp
+
+                        <input
+                            type="tel"
+                            id="telefone"
+                            placeholder="(00) 00000-0000"
+                            autocomplete="tel"
+                            required
+                        >
+
+                    </label>
+
+
+                    <button
+                        type="submit"
+                        class="catalogo-button"
+                    >
+
+                        Baixar catálogo
+
+                        <span>
+                            ↓
+                        </span>
+
+                    </button>
+
+                </form>
+
+
+                <p class="catalogo-info">
+                    ✦ Catálogo da Mariju em PDF
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             BANNER
+        ========================== -->
+
+        <section class="pink-banner">
+
+            <span>
+                MAIS QUE UMA LOJA
+            </span>
+
+            <h2>
+                Beleza nos detalhes.
+                <br>
+                <em>Carinho em cada escolha.</em>
+            </h2>
+
+        </section>
+
+
+        <!-- =========================
+             SOBRE
+        ========================== -->
+
+        <section id="sobre" class="about">
+
+            <div class="about-title">
+
+                <span>
+                    SOBRE A MARIJU
+                </span>
+
+                <h2>
+                    Feita para
+                    <em>você.</em>
+                </h2>
+
+            </div>
+
+
+            <div class="about-text">
+
+                <p>
+                    A Mariju Manoel Ribas é uma loja
+                    variada de acessórios, cosméticos,
+                    esmalteria, decoração e presentes.
+                </p>
+
+                <p>
+                    Um espaço pensado para quem gosta
+                    de beleza, estilo, novidades e
+                    daqueles pequenos detalhes que
+                    fazem toda diferença.
+                </p>
+
+                <p>
+                    Estamos localizados na Avenida
+                    Sete de Setembro, nº 512,
+                    em Manoel Ribas, Paraná.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CATEGORIAS
+        ========================== -->
+
+        <section
+            id="categorias"
+            class="categories"
+        >
+
+            <div class="categories-title">
+
+                <span>
+                    ENCONTRE SEU FAVORITO
+                </span>
+
+                <h2>
+                    Tudo que você
+                    <em>ama.</em>
+                </h2>
+
+            </div>
+
+
+            <div class="category-grid">
+
+
+                <div class="category-card pink-card">
+
+                    <span class="number">
+                        01
+                    </span>
+
+                    <div class="category-icon">
+                        ✦
+                    </div>
+
+                    <h3>
+                        Acessórios
+                    </h3>
+
+                    <p>
+                        Peças e detalhes para
+                        completar seu estilo.
+                    </p>
+
+                    <span class="arrow">
+                        →
+                    </span>
+
+                </div>
+
+
+                <div class="category-card">
+
+                    <span class="number">
+                        02
+                    </span>
+
+                    <div class="category-icon">
+                        ♡
+                    </div>
+
+                    <h3>
+                        Cosméticos
+                    </h3>
+
+                    <p>
+                        Produtos para cuidar
+                        da sua beleza.
+                    </p>
+
+                    <span class="arrow">
+                        →
+                    </span>
+
+                </div>
+
+
+                <div class="category-card pink-card">
+
+                    <span class="number">
+                        03
+                    </span>
+
+                    <div class="category-icon">
+                        ✿
+                    </div>
+
+                    <h3>
+                        Esmalteria
+                    </h3>
+
+                    <p>
+                        Cores para deixar
+                        suas unhas lindas.
+                    </p>
+
+                    <span class="arrow">
+                        →
+                    </span>
+
+                </div>
+
+
+                <div class="category-card">
+
+                    <span class="number">
+                        04
+                    </span>
+
+                    <div class="category-icon">
+                        ◇
+                    </div>
+
+                    <h3>
+                        Decoração
+                    </h3>
+
+                    <p>
+                        Detalhes para deixar
+                        tudo mais especial.
+                    </p>
+
+                    <span class="arrow">
+                        →
+                    </span>
+
+                </div>
+
+
+                <div class="category-card pink-card">
+
+                    <span class="number">
+                        05
+                    </span>
+
+                    <div class="category-icon">
+                        🎁
+                    </div>
+
+                    <h3>
+                        Presentes
+                    </h3>
+
+                    <p>
+                        Escolhas especiais para
+                        pessoas especiais.
+                    </p>
+
+                    <span class="arrow">
+                        →
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             GALERIA
+        ========================== -->
+
+        <section
+            id="galeria"
+            class="gallery"
+        >
+
+            <div class="gallery-title">
+
+                <span>
+                    UM POUQUINHO DA MARIJU
+                </span>
+
+                <h2>
+                    Nossa loja.
+                </h2>
+
+                <p>
+                    Conheça um pouco mais
+                    do nosso espaço.
+                </p>
+
+            </div>
+
+
+            <div class="gallery-grid">
+
+                <div class="photo photo-large">
+
+                    <img
+                        src="images (1).jpeg"
+                        alt="Fachada da Mariju"
+                    >
+
+                </div>
+
+
+
+
+                <div class="photo">
+
+                    <img
+                        src="ima.jpeg"
+                        alt="Produtos da Mariju"
+                    >
+
+                </div>
+
+
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             LOCALIZAÇÃO
+        ========================== -->
+
+        <section
+            id="localizacao"
+            class="location"
+        >
+
+            <div class="location-content">
+
+                <span>
+                    📍 VENHA NOS VISITAR
+                </span>
+
+                <h2>
+                    A Mariju está
+                    <em>te esperando.</em>
+                </h2>
+
+                <p>
+                    Avenida Sete de Setembro, nº 512
+                    <br>
+                    Manoel Ribas — Paraná
+                </p>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Avenida+Sete+de+Setembro+512+Manoel+Ribas+PR"
+                    target="_blank"
+                    rel="noopener"
+                    class="map-button"
+                >
+                    Abrir no Google Maps →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FINAL
+        ========================== -->
+
+        <section class="final">
+
+            <span>
+                MARIJU • MANOEL RIBAS
+            </span>
+
+            <h2>
+                Seu lugar favorito
+                <br>
+                <em>
+                    para encontrar coisas lindas.
+                </em>
+            </h2>
+
+            <a href="#inicio">
+                Voltar ao início ↑
             </a>
 
-            <a href="#localizacao" class="button outline">
-                Como chegar
-            </a>
+        </section>
 
+    </main>
+
+
+    <!-- =========================
+         RODAPÉ
+    ========================== -->
+
+    <footer>
+
+        <div class="footer-logo">
+            mariju<span>.</span>
         </div>
 
-    </div>
-
-
-    <!-- LADO DIREITO: CADASTRO -->
-    <div class="cadastro">
-
-        <div class="cadastro-icon">
-            ♡
-        </div>
-
-        <p class="cadastro-label">
-            FAÇA PARTE DA MARIJU
+        <p>
+            Acessórios • Cosméticos • Esmalteria
+            • Decoração • Presentes
         </p>
-
-        <h2>
-            Fique por dentro
-            <em>das novidades.</em>
-        </h2>
-
-        <p class="cadastro-text">
-            Cadastre-se para receber novidades,
-            lançamentos e informações da Mariju.
-        </p>
-
-        <form>
-
-            <div class="campo">
-
-                <label for="nome">
-                    Seu nome
-                </label>
-
-                <input
-                    type="text"
-                    id="nome"
-                    name="nome"
-                    placeholder="Digite seu nome"
-                    required>
-
-            </div>
-
-
-            <div class="campo">
-
-                <label for="email">
-                    Seu e-mail
-                </label>
-
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Digite seu e-mail"
-                    required>
-
-            </div>
-
-
-            <div class="campo">
-
-                <label for="telefone">
-                    WhatsApp
-                </label>
-
-                <input
-                    type="tel"
-                    id="telefone"
-                    name="telefone"
-                    placeholder="(00) 00000-0000">
-
-            </div>
-
-
-            <button type="submit" class="cadastro-button">
-                Quero receber novidades →
-            </button>
-
-        </form>
 
         <small>
-            Seus dados serão utilizados apenas
-            para comunicação da Mariju.
+            © 2026 Mariju — Manoel Ribas, Paraná.
         </small>
 
-    </div>
+    </footer>
 
-</section>
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script>
+
+        const formulario =
+            document.getElementById("catalogoForm");
+
+        const nome =
+            document.getElementById("nome");
+
+        const telefone =
+            document.getElementById("telefone");
+
+
+        formulario.addEventListener(
+            "submit",
+            function(event) {
+
+                event.preventDefault();
+
+
+                const nomeValor =
+                    nome.value.trim();
+
+                const telefoneValor =
+                    telefone.value.trim();
+
+
+                if (
+                    nomeValor === "" ||
+                    telefoneValor === ""
+                ) {
+
+                    alert(
+                        "Por favor, preencha seu nome e WhatsApp."
+                    );
+
+                    return;
+                }
+
+
+                /*
+                 * O formulário está preenchido.
+                 *
+                 * Agora abre o catálogo.
+                 */
+
+                window.open(
+                    "catalogo-mariju.pdf",
+                    "_blank"
+                );
+
+            }
+        );
+
+
+        /*
+         * Máscara simples para WhatsApp
+         */
+
+        telefone.addEventListener(
+            "input",
+            function() {
+
+                let valor =
+                    telefone.value.replace(/\D/g, "");
+
+                if (valor.length > 11) {
+                    valor = valor.substring(0, 11);
+                }
+
+                if (valor.length <= 10) {
+
+                    valor = valor.replace(
+                        /^(\d{2})(\d)/,
+                        "($1) $2"
+                    );
+
+                    valor = valor.replace(
+                        /(\d{4})(\d)/,
+                        "$1-$2"
+                    );
+
+                } else {
+
+                    valor = valor.replace(
+                        /^(\d{2})(\d)/,
+                        "($1) $2"
+                    );
+
+                    valor = valor.replace(
+                        /(\d{5})(\d)/,
+                        "$1-$2"
+                    );
+
+                }
+
+                telefone.value = valor;
+
+            }
+        );
+
+    </script>
+
+</body>
+
+</html>
