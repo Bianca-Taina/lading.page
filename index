@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Mariju Manoel Ribas — acessórios, cosméticos, esmalteria, decoração e presentes.">
+
+    <title>Mariju | Manoel Ribas</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- =========================
+         MENU
+    ========================== -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            Mariju<span>.</span>
+        </div>
+
+        <div class="menu">
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#categorias">Categorias</a>
+            <a href="#localizacao">Localização</a>
+        </div>
+
+        <a href="#localizacao" class="menu-button">
+            Visite-nos
+        </a>
+
+    </nav>
+
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <header id="inicio" class="hero">
+
+        <div class="hero-content">
+
+            <span class="small-title">
+                MARIJU • MANOEL RIBAS
+            </span>
+
+            <h1>
+                Tudo o que combina
+                <span>com você.</span>
+            </h1>
+
+            <p>
+                Acessórios, cosméticos, esmalteria, decoração
+                e presentes em um só lugar.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#categorias" class="button primary">
+                    Conheça a Mariju
+                </a>
+
+                <a href="#localizacao" class="button secondary">
+                    Onde estamos
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-decoration decoration-one"></div>
+        <div class="hero-decoration decoration-two"></div>
+
+    </header>
+
+
+    <!-- =========================
+         SOBRE
+    ========================== -->
+
+    <section id="sobre" class="about">
+
+        <div class="section-label">
+            SOBRE A MARIJU
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-title">
+
+                <h2>
+                    Um espaço feito
+                    para <em>você.</em>
+                </h2>
+
+            </div>
+
+            <div class="about-text">
+
+                <p>
+                    A Mariju Manoel Ribas é uma loja variada,
+                    criada para reunir estilo, beleza,
+                    criatividade e carinho em cada detalhe.
+                </p>
+
+                <p>
+                    Aqui você encontra acessórios, cosméticos,
+                    esmalteria, decoração e presentes — tudo
+                    pensado para diferentes estilos, momentos
+                    e ocasiões.
+                </p>
+
+                <p>
+                    Seja para encontrar algo especial para você
+                    ou escolher um presente para alguém querido,
+                    a Mariju está pronta para fazer parte desses
+                    momentos.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CATEGORIAS
+    ========================== -->
+
+    <section id="categorias" class="categories">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                ENCONTRE O SEU
+            </span>
+
+            <h2>
+                Nossas categorias
+            </h2>
+
+            <p>
+                Variedade para diferentes estilos,
+                momentos e ocasiões.
+            </p>
+
+        </div>
+
+
+        <div class="cards">
+
+            <!-- CARD 1 -->
+
+            <div class="card">
+
+                <div class="card-number">
+                    01
+                </div>
+
+                <div class="card-icon">
+                    ✦
+                </div>
+
+                <h3>
+                    Acessórios
+                </h3>
+
+                <p>
+                    Detalhes que complementam seu estilo
+                    e deixam cada produção ainda mais especial.
+                </p>
+
+            </div>
+
+
+            <!-- CARD 2 -->
+
+            <div class="card">
+
+                <div class="card-number">
+                    02
+                </div>
+
+                <div class="card-icon">
+                    ♡
+                </div>
+
+                <h3>
+                    Cosméticos
+                </h3>
+
+                <p>
+                    Opções para cuidar de você,
+                    valorizar sua beleza e se sentir ainda melhor.
+                </p>
+
+            </div>
+
+
+            <!-- CARD 3 -->
+
+            <div class="card">
+
+                <div class="card-number">
+                    03
+                </div>
+
+                <div class="card-icon">
+                    ✿
+                </div>
+
+                <h3>
+                    Esmalteria
+                </h3>
+
+                <p>
+                    Cores e opções para deixar suas unhas
+                    do seu jeito e completar seu visual.
+                </p>
+
+            </div>
+
+
+            <!-- CARD 4 -->
+
+            <div class="card">
+
+                <div class="card-number">
+                    04
+                </div>
+
+                <div class="card-icon">
+                    ◇
+                </div>
+
+                <h3>
+                    Decoração
+                </h3>
+
+                <p>
+                    Detalhes para deixar seus ambientes
+                    com mais personalidade e charme.
+                </p>
+
+            </div>
+
+
+            <!-- CARD 5 -->
+
+            <div class="card">
+
+                <div class="card-number">
+                    05
+                </div>
+
+                <div class="card-icon">
+                    🎁
+                </div>
+
+                <h3>
+                    Presentes
+                </h3>
+
+                <p>
+                    Encontre opções especiais para surpreender
+                    alguém querido — ou presentear você mesma.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FRASE DE DESTAQUE
+    ========================== -->
+
+    <section class="quote">
+
+        <div class="quote-content">
+
+            <span>
+                MARIJU
+            </span>
+
+            <h2>
+                Pequenos detalhes.
+                <br>
+                Grandes momentos.
+            </h2>
+
+            <p>
+                Porque às vezes é aquele pequeno detalhe
+                que deixa tudo mais especial.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         LOCALIZAÇÃO
+    ========================== -->
+
+    <section id="localizacao" class="location">
+
+        <div class="location-content">
+
+            <div class="section-label">
+                VENHA NOS VISITAR
+            </div>
+
+            <h2>
+                Estamos em
+                <span>Manoel Ribas.</span>
+            </h2>
+
+            <p>
+                A Mariju está localizada em um ponto de fácil
+                acesso no centro de Manoel Ribas, Paraná.
+            </p>
+
+            <div class="address">
+
+                <strong>
+                    Avenida Sete de Setembro, nº 512
+                </strong>
+
+                <span>
+                    Manoel Ribas — Paraná
+                </span>
+
+            </div>
+
+            <a
+                href="https://www.google.com/maps/search/?api=1&query=Avenida+Sete+de+Setembro+512+Manoel+Ribas+PR"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="button primary">
+                Abrir no Google Maps
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CTA FINAL
+    ========================== -->
+
+    <section class="final-cta">
+
+        <div>
+
+            <span>
+                MARIJU • MANOEL RIBAS
+            </span>
+
+            <h2>
+                Encontre algo
+                que combine com você.
+            </h2>
+
+            <p>
+                Acessórios, beleza, decoração e presentes
+                em um só lugar.
+            </p>
+
+            <a href="#inicio" class="button light">
+                Voltar ao início
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="footer-logo">
+            Mariju<span>.</span>
+        </div>
+
+        <p>
+            Acessórios • Cosméticos • Esmalteria •
+            Decoração • Presentes
+        </p>
+
+        <p class="copyright">
+            © 2026 Mariju — Manoel Ribas, Paraná.
+            Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
