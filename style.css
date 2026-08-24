@@ -1,298 +1,240 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+/* =========================================
+   CADASTRO
+========================================= */
+
+.cadastro {
+    width: 100%;
+    max-width: 430px;
+
+    padding: 40px;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    border: 1px solid #f0dce1;
+
+    border-radius: 28px;
+
+    position: relative;
+
+    z-index: 5;
+
+    box-shadow:
+        0 30px 70px rgba(140, 70, 90, 0.15);
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #fffaf7;
-    color: #302824;
-}
-
-
-/* =========================
-   HERO
-========================= */
-
-.hero {
-    min-height: 100vh;
+.cadastro-icon {
+    width: 50px;
+    height: 50px;
 
     display: flex;
     align-items: center;
+    justify-content: center;
 
-    padding: 80px 8%;
+    border-radius: 50%;
 
-    background: linear-gradient(
-        135deg,
-        #fffaf7,
-        #f4dedf
-    );
-}
+    background: #fff0f4;
 
-.conteudo {
-    max-width: 800px;
-}
+    color: #df7f95;
 
-.mini-titulo,
-.titulo-pequeno {
-    color: #b96972;
-
-    font-size: 13px;
-
-    font-weight: bold;
-
-    letter-spacing: 4px;
-
-    margin-bottom: 25px;
-}
-
-h1 {
-    font-family: Georgia, serif;
-
-    font-size: clamp(50px, 8vw, 95px);
-
-    line-height: 0.95;
-
-    font-weight: normal;
-}
-
-h1 span {
-    display: block;
-
-    color: #c77d84;
-
-    font-style: italic;
-}
-
-.descricao {
-    max-width: 600px;
-
-    margin-top: 30px;
-
-    color: #6f6560;
-
-    font-size: 18px;
-
-    line-height: 1.7;
-}
-
-
-/* =========================
-   BOTÃO
-========================= */
-
-.botao {
-    display: inline-block;
-
-    margin-top: 30px;
-
-    padding: 15px 28px;
-
-    background: #c77d84;
-
-    color: white;
-
-    text-decoration: none;
-
-    border-radius: 30px;
-
-    font-weight: bold;
-
-    transition: 0.3s;
-}
-
-.botao:hover {
-    background: #a95f68;
-
-    transform: translateY(-3px);
-}
-
-
-/* =========================
-   SEÇÕES
-========================= */
-
-section {
-    padding: 100px 8%;
-}
-
-.container {
-    max-width: 1100px;
-
-    margin: auto;
-}
-
-section h2 {
-    font-family: Georgia, serif;
-
-    font-size: clamp(40px, 5vw, 65px);
-
-    font-weight: normal;
-
-    margin-bottom: 30px;
-}
-
-section p {
-    max-width: 750px;
-
-    color: #706762;
-
-    font-size: 18px;
-
-    line-height: 1.8;
+    font-size: 25px;
 
     margin-bottom: 20px;
 }
 
+.cadastro-label {
+    color: #d86f86;
 
-/* =========================
-   CATEGORIAS
-========================= */
+    font-size: 10px;
 
-.categorias {
-    background: #f5ebe6;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 12px;
 }
 
-.cards {
-    display: grid;
-
-    grid-template-columns: repeat(5, 1fr);
-
-    gap: 15px;
-
-    margin-top: 50px;
-}
-
-.card {
-    background: white;
-
-    padding: 30px 20px;
-
-    min-height: 230px;
-
-    border: 1px solid #eadbd5;
-
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-8px);
-
-    box-shadow: 0 15px 35px rgba(70, 40, 30, 0.1);
-}
-
-.card h3 {
-    color: #b96972;
-
-    font-family: Georgia, serif;
-
-    font-size: 23px;
-
-    margin-bottom: 20px;
-}
-
-.card p {
-    font-size: 15px;
-
-    line-height: 1.6;
-}
-
-
-/* =========================
-   LOCALIZAÇÃO
-========================= */
-
-.localizacao {
-    text-align: center;
-
-    background: #302824;
-
-    color: white;
-}
-
-.localizacao h2 {
-    color: white;
-}
-
-.localizacao p {
-    margin-left: auto;
-    margin-right: auto;
-
-    color: #d8cfca;
-}
-
-.localizacao .botao {
-    background: #d18a91;
-}
-
-
-/* =========================
-   FOOTER
-========================= */
-
-footer {
-    padding: 50px 20px;
-
-    text-align: center;
-
-    background: #201b18;
-
-    color: white;
-}
-
-footer h2 {
-    font-family: Georgia, serif;
-
-    color: #d18a91;
+.cadastro h2 {
+    font-family: "Playfair Display", serif;
 
     font-size: 35px;
+
+    line-height: 1.1;
+
+    font-weight: 500;
+
+    color: #33252a;
 
     margin-bottom: 15px;
 }
 
-footer p {
-    color: #aaa09a;
+.cadastro h2 em {
+    display: block;
+
+    color: #df7f95;
+
+    font-style: italic;
+}
+
+.cadastro-text {
+    color: #817177;
 
     font-size: 13px;
 
-    margin-top: 10px;
+    line-height: 1.6;
+
+    margin-bottom: 25px;
 }
 
 
-/* =========================
+/* CAMPOS */
+
+.campo {
+    margin-bottom: 16px;
+}
+
+.campo label {
+    display: block;
+
+    color: #65565d;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    margin-bottom: 7px;
+}
+
+.campo input {
+    width: 100%;
+
+    height: 48px;
+
+    padding: 0 15px;
+
+    border: 1px solid #ead9de;
+
+    border-radius: 12px;
+
+    outline: none;
+
+    background: #fffafb;
+
+    color: #33252a;
+
+    font-family: "DM Sans", sans-serif;
+
+    font-size: 13px;
+
+    transition: .3s;
+}
+
+.campo input::placeholder {
+    color: #b7a7ae;
+}
+
+.campo input:focus {
+    border-color: #df7f95;
+
+    background: white;
+
+    box-shadow:
+        0 0 0 3px rgba(223, 127, 149, .1);
+}
+
+
+/* BOTÃO */
+
+.cadastro-button {
+    width: 100%;
+
+    height: 52px;
+
+    margin-top: 5px;
+
+    border: none;
+
+    border-radius: 13px;
+
+    background: #df7f95;
+
+    color: white;
+
+    font-family: "DM Sans", sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.cadastro-button:hover {
+    background: #ce687f;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 25px rgba(223, 127, 149, .25);
+}
+
+.cadastro small {
+    display: block;
+
+    margin-top: 17px;
+
+    color: #aa9ba1;
+
+    font-size: 9px;
+
+    line-height: 1.5;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   HERO COM CADASTRO
+========================================= */
+
+.hero {
+    grid-template-columns: minmax(0, 1fr) minmax(350px, 430px);
+
+    gap: 80px;
+}
+
+
+/* =========================================
    CELULAR
-========================= */
+========================================= */
 
-@media (max-width: 800px) {
+@media (max-width: 900px) {
 
-    .cards {
-        grid-template-columns: 1fr 1fr;
+    .hero {
+        grid-template-columns: 1fr;
+
+        gap: 50px;
+    }
+
+    .cadastro {
+        max-width: 550px;
+
+        margin: auto;
     }
 
 }
-
 
 @media (max-width: 550px) {
 
-    .hero {
-        padding: 100px 7%;
+    .cadastro {
+        padding: 28px 22px;
+
+        border-radius: 22px;
     }
 
-    .cards {
-        grid-template-columns: 1fr;
-    }
-
-    section {
-        padding: 70px 7%;
-    }
-
-    h1 {
-        font-size: 52px;
+    .cadastro h2 {
+        font-size: 30px;
     }
 
 }
